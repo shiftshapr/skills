@@ -56,6 +56,7 @@ For every cell of the grid (A2.3), find what each product does today **and what 
 - Check both halves: an API and table can exist with no UI, or a UI with no enforcement in a given feed. Say which half exists and in which surfaces it is enforced.
 - Never write "no X" or "has no". Write "not found in <where searched>" and put it in the owner questions. **Ask the owner what is planned** before calling anything a gap; planned features go in the table as planned.
 - A lens or view that decides what reaches you on a page is itself a content gate. Include it.
+- **A number from a subagent or an API is a claim until you re-read it yourself** (learned on Bridges, when a subagent's count was quoted after the URL it used returned 404). Take the API route from the repo's code (router prefix plus route), not a guess: a wrong path or the site root returns 404 or a redirect that looks like "down". Page to the end, count by a named field, and write the URL, the field and the date next to the number. A CDN may block a script's default user agent; retry with `curl` before calling the API unreachable.
 
 Then three lists: **gaps** (cells with nothing, or only a policy sentence), **who-sets-it skew** (where the person has no say), and **agents** (how each cell treats an AI agent). This is the most useful part for the room and for the backlog: name the gaps plainly and give a fix or options with trade-offs and a leaning for each. Put one or two "in practice" slides into the statement after the design rule only if the owner wants them; never claim staging work is live.
 
