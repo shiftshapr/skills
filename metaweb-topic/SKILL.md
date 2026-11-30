@@ -110,7 +110,7 @@ Rules: three short paragraphs at most per slide, read-aloud sentences, no jargon
 Three groups, as on gates slide 18: **your experience** (which X gives you control, which takes it away), **the book** (what is missing from our treatment of X), **build** (what would you build or verify). Plus the property question.
 
 ### A5. Report and stop
-Show the owner the brief's grid, the design rule, the principles verdict, the in-practice table, the statement and the open questions, including "is anything here planned that I didn't find?" for every not-found cell. Ask what to change. **GATE 1.** When the owner corrects a fact, fix the file and add the lesson to the search rules in A1b.
+Show the owner the brief's grid, the design rule, the principles verdict, the in-practice table, the statement and the open questions, including "is anything here planned that I didn't find?" for every not-found cell. For every choice put to the owner (grid, design rule, wording), say in the same question what it is, why it was chosen, two alternatives with trade-offs, and a leaning. For every "how is this planned?" question, bring options with a leaning, not a bare question. Ask what to change. **GATE 1.** When the owner corrects a fact, fix the file and add the lesson to the search rules in A1b.
 
 ## Phase B: Session and harvest
 
