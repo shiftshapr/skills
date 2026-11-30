@@ -6,6 +6,7 @@ scripts or templates it uses.
 | Skill | What it does |
 |---|---|
 | [substack-lens-replies](substack-lens-replies/SKILL.md) | Daily Substack outreach, end to end: finds posts from your inbox and keyword search, comments with one real question through your project's lens, follows up on replies, hearts, drafts proposals, files notifications, keeps a tracker doc and emails a summary. |
+| [metaweb-topic](metaweb-topic/SKILL.md) | Explores one building block of the layered web (gates, bridges, filters, identity) as a community listening session: researches it against a book of principles and against what your own products really do, drafts a read-aloud opening statement and slides, then harvests the room's answers into proposals. Your folders and naming rules live in a local `settings.local.md`. |
 | [stash-secret](stash-secret/SKILL.md) | Puts backup codes, recovery keys and wallet seed words into the macOS Passwords app without Claude ever reading them: queues them in an import file you import by hand, then deletes it. |
 
 ## Video
