@@ -3,3 +3,4 @@
 **/glossary.json
 __pycache__/
 .DS_Store
+**/settings.local.md
