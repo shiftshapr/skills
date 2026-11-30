@@ -7,6 +7,7 @@ scripts or templates it uses.
 |---|---|
 | [substack-lens-replies](substack-lens-replies/SKILL.md) | Daily Substack outreach, end to end: finds posts from your inbox and keyword search, comments with one real question through your project's lens, follows up on replies, hearts, drafts proposals, files notifications, keeps a tracker doc and emails a summary. |
 | [stash-secret](stash-secret/SKILL.md) | Puts backup codes, recovery keys and wallet seed words into the macOS Passwords app without Claude ever reading them: queues them in an import file you import by hand, then deletes it. |
+| [thread-harvest](thread-harvest/SKILL.md) | Closes out a thread the same way every time: finds what it left behind and clears only what is safely its own, saves each learning where a later session will find it, spots the makings of a new skill or a fix to an existing one, writes a handoff, and gives a verdict. Includes a hook that suggests a new thread when the context gets long. |
 
 ## Video
 
