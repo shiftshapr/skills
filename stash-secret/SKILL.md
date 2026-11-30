@@ -48,6 +48,14 @@ in the file or in the app (2026-11-26: two of three Discord rows were dropped). 
 username unique per entry, for example by putting the date in it, and after the import
 ask them for the count on the result dialog ("N of M imported"), not only "did it work".
 
+**Secrets inside a larger text dump** (a notes export, a journal, a chat log). To find
+them, print only `file:line`, never the line itself, not even through a masking `sed`:
+masking regexes miss values (2026-11-29: a "masked" grep showed a password and a recovery
+code in full). To queue them, copy each line range with `sed -n 'A,Bp' <file> > <out>`
+into a mode-700 scratch folder (`umask 077`), check only its byte count, and `add --file`
+each one. After `finish`, delete those copies with `rm -P`, one path at a time. The
+original notes still hold the secrets: tell them which pages to clean, by date or name.
+
 Binary files (keystores, certificates) cannot go in Passwords. Seal them in an encrypted
 disk image (`hdiutil create -encryption AES-256 -stdinpass`, passphrase generated in the
 script and never printed), verify the passphrase opens it, and queue the passphrase.
