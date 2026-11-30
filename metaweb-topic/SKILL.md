@@ -119,6 +119,8 @@ Show the owner the brief's grid, the design rule, the principles verdict, the in
 - **Run sheet** for the live assistant, if the settings name one: when it may speak, how it greets latecomers, and that it must capture answers to each closing question.
 - **Consent line**: ask before using anyone's reaction in a video; confirm before the recording stops.
 - Optionally the related skills named in the settings (speaking prep, a feature pad).
+- **Check the live assistant's own wording for the last topic** (learned on the second topic: the assistant's presenting-mode welcome still named the first topic). Grep its code for the previous topic's name before the session; a fix on a production box waits for the owner's go.
+- **Start the assistant before anyone joins** (on the first topic it joined late and missed the statement and first reactions), and after each closing question ask it to sum up that question so the answer lands in its log with a timestamp.
 
 ### B2. After the session
 1. Get the full transcript (from the source named in the settings); live summaries miss what the assistant didn't hear. Process the recording into video only if wanted.
