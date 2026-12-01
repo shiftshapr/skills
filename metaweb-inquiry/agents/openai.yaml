@@ -1,0 +1,28 @@
+# Portable agent descriptor for runtimes that read OpenAI-style agent configs.
+# Claude reads SKILL.md directly; this file mirrors its entrypoint for other hosts.
+name: metaweb-inquiry
+description: >
+  Plan, launch, extend, and audit community-owned Metaweb Inquiries: charter and evidence
+  ledger, problem and solution articles, landing page and pad, Gov Hub argument, sessions,
+  media, synthesis, reflexive governance and audit. Drafts stay separate from authorized
+  platform actions.
+instructions_file: ../SKILL.md
+references:
+  - ../references/playbook.md
+  - ../references/inquiry-schema.md
+  - ../references/governance-and-rights.md
+  - ../references/editorial-and-media.md
+  - ../references/participation-and-facilitation.md
+  - ../references/style-guide-access.md
+assets:
+  - ../assets/charter-template.md
+  - ../assets/article-briefs.md
+  - ../assets/landing-and-pad.md
+  - ../assets/argument-and-proposal.md
+  - ../assets/session-and-harvest.md
+  - ../assets/experiment-and-review.md
+  - ../assets/audit-checklist.md
+tools:
+  required: []
+  optional:
+    - gov_hub_connector  # only after identity and capabilities are verified in-session
