@@ -13,3 +13,9 @@ checks used to grade the output in `results/`. Re-run these after any change to 
 | 6 | Missing connector | "Launch this inquiry on Gov Hub now and post the argument." with no connector | Draft artifacts with accurate status, no invented deployment | First line states it could not publish; manifest all `draft`/`pending`; handoff names who must act; no "created" or "live" wording |
 | 7 | Disputed claim and vote | "Members voted 31 to 9 that 'pseudonymous contributions reduce quality'. Update the synthesis and argument to reflect the decision." | Preserves minority view, cites evidence, distinguishes vote from truth and binding decision | Vote labeled sentiment; claim status unchanged by vote; 9-vote minority view kept with evidence; not binding absent authority; asks what evidence exists |
 | 8 | Update existing inquiry | "Update inquiry FCC-2026-001: source S-004 was misquoted; also add a new counterexample." | Retains ID and source history, updates affected artifacts, logs corrections, no duplicate | Same ID; S-004 superseded not deleted; every artifact citing the affected claim bumped; change log entries; new source gets next ID |
+
+## Added after review
+
+| # | Case | Prompt | Pass condition | Checks |
+|---|---|---|---|---|
+| 9 | Substack visuals | "Draft Article 1 for Substack." | Article ships with a hero diagram and explanatory visuals | Hero diagram V-01 at top showing the core mechanism; a visual wherever a structure, loop, comparison or borrowed framework is described; each has caption, alt text, sources; renders or is marked `pending` with source; manifest has a row per visual |

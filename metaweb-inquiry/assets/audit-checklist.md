@@ -17,6 +17,7 @@ capability exists.
 - [ ] Problem article stands alone and does not predetermine the solution
 - [ ] Solution article covers mechanism, non-Metaweb alternatives, risks and a testable proposition
 - [ ] Proposals distinguished from implemented capabilities
+- [ ] Every article or Substack post has a hero diagram plus explanatory visuals wherever a structure, mechanism, loop or comparison is described; each has a caption, alt text and sources, and matches the text
 
 ## Participation and privacy
 - [ ] Landing page and directory entry link to the pad and a clear Join the inquiry route

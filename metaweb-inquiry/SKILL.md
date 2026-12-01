@@ -80,7 +80,7 @@ Pick the mode from the request. Support a complete package or a single component
 | Mode | Produces | Load |
 |---|---|---|
 | Frame | Charter, central question, research questions, evidence ledger | `references/inquiry-schema.md`, `assets/charter-template.md` |
-| Produce | Article 1 and 2 drafts or briefs, landing page, pad, media scripts | `references/editorial-and-media.md`, `assets/article-briefs.md`, `assets/landing-and-pad.md` |
+| Produce | Article 1 and 2 drafts or briefs with hero diagram and explanatory visuals, landing page, pad, media scripts | `references/editorial-and-media.md`, `assets/article-briefs.md`, `assets/landing-and-pad.md` |
 | Launch | Authorized creation through a verified connector, or an implementation-ready handoff | `references/inquiry-schema.md`, `references/governance-and-rights.md` (connector section) |
 | Facilitate | Session agenda, triads, prompts, consent script, harvest | `references/participation-and-facilitation.md`, `assets/session-and-harvest.md` |
 | Synthesize | Claim and evidence map, findings with confidence, minority positions | `references/inquiry-schema.md` |
@@ -108,6 +108,11 @@ Facilitate and Audit in that order, plus Launch only if destinations are authori
    still learns something, and does not present the Metaweb answer as inevitable. Article 2
    returns to the mechanism, examines at least one non-Metaweb alternative, names failure modes
    and states testable predictions. Link both to the inquiry ID and to claim IDs.
+   Every article (and any Substack post) ships with visuals: a **hero diagram** that shows the
+   article's core idea at a glance, plus as many explanatory diagrams and images as help a reader
+   fully understand it (mechanisms, structures, comparisons, loops, timelines). Where the argument
+   uses a structure other people have drawn before (for example the trivium), draw it. Follow
+   the visuals section of `references/editorial-and-media.md`.
 5. **Landing page, pad, argument.** One canonical landing page whose primary call to action is
    **Join the inquiry**. A pad with the twelve sections in `assets/landing-and-pad.md`. An
    initial Gov Hub argument from `assets/argument-and-proposal.md`. Include mobile
@@ -150,7 +155,7 @@ Every complete-inquiry run ends with this table, and partial runs include the ro
 
 Status is exactly one of `draft`, `reviewed`, `published`, `pending`. Use `published` only with
 a verified URL or id from this session. Rows: inquiry ID, charter, evidence ledger, Article 1,
-Article 2, landing page, pad, argument, session plan, media scripts, rights review,
+Article 2, article visuals (one row per image), landing page, pad, argument, session plan, media scripts, rights review,
 implementation plan or launch handoff, proposed experiments, owners, links. After the table,
 list **Decisions needed** (who, what, by when if known) and **Withheld material** (counts and
 reasons only) when applicable.

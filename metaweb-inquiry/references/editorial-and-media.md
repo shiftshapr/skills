@@ -35,6 +35,36 @@ invitation.
 - Public articles use only public sources and consented material.
 - No em dashes. Apply the Writing Style Guide when reachable.
 
+## Visuals for articles and Substack posts
+
+Always produce visual imagery for every article and Substack post. A text-only article is
+incomplete.
+
+- **Hero diagram (required).** One image at the top that shows the article's central idea or
+  mechanism at a glance: the problem's structure in Article 1, the proposed arrangement and its
+  alternatives in Article 2. A diagram, not decorative stock imagery.
+- **Explanatory visuals (as many as aid understanding).** Add one wherever a reader would
+  otherwise have to hold a structure in their head: a mechanism or causal chain, a cycle or
+  feedback loop, a comparison of approaches, a before and after, a timeline, a layered model,
+  roles and relationships, a classical framework the text relies on (for example the trivium,
+  which others have drawn as a triangle or circle; draw it rather than only describe it).
+  Typical articles need three to six; a short note may need one or two.
+- **Plan them in the brief.** For each visual list: ID (`V-01`), placement (after which
+  paragraph), what it shows, type (diagram, chart, illustration, photo), content and labels,
+  source IDs for any data or quoted structure, and alt text.
+- **Make them.** Build diagrams as SVG or Mermaid where the host can render them, otherwise as
+  PNG; use an image tool for illustrations when one is available. When no tool can render
+  images, deliver the full spec plus Mermaid or SVG source and mark the visual `pending`.
+- **Accuracy.** A diagram is a claim. It must match the text and the evidence ledger, label
+  proposals as proposals, and cite the source of any data or borrowed framework. Do not invent
+  numbers to fill a chart.
+- **Format.** Substack-friendly width (about 1456 px wide for the hero), readable at phone size,
+  high contrast, no text smaller than a caption, a caption under each image, and alt text on
+  every image. No em dashes in labels or captions.
+- **Privacy.** Visuals follow the same visibility rules as text: no private material, faces or
+  names without consent.
+- **Reuse.** The hero diagram doubles as the social card and the promo's key frame.
+
 ## Media package
 
 | Asset | Default |

@@ -13,6 +13,8 @@ Inquiry ID: [ID]    Each article: Status / Version / Audience / Sources used (ID
 - What remains unresolved: [costs, uncertainty, affected interests]
 - Wider implications: [earned through examples and evidence]
 - Invitation: [central question; Join the inquiry: landing page; pad]
+- Hero diagram: [V-01: what it shows at a glance; type; labels; alt text]
+- Explanatory visuals: [V-02...: placement, what it explains, type, labels, sources, alt text]
 - Check: would a reader who never sees Article 2 learn something? Does it avoid presenting the
   Metaweb answer as inevitable?
 
@@ -29,6 +31,8 @@ Inquiry ID: [ID]    Each article: Status / Version / Audience / Sources used (ID
 - What would have to be true: [for each approach]
 - Experiments: [predictions, falsification tests, measures]
 - Invitation: [contribute alternatives, evidence or tests in the pad]
+- Hero diagram: [V-01: the proposed arrangement and its alternatives at a glance]
+- Explanatory visuals: [V-02...: e.g. architecture, participant journey, comparison table, experiment design]
 
 ## Correction log
 | Date | Article and version | Claim | Change | Reason and source |
