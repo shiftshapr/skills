@@ -80,7 +80,31 @@ Before any connector action:
 5. After acting, cite the returned id or URL in the manifest. Without one, status stays `draft`
    or `pending`.
 
-Observed on 2026-12-01 (re-verify each run): the Canopi MCP connector exposes Gov Hub
+### What Gov Hub has today (checked against its code on 2026-12-01; re-verify)
+
+Exists in Gov Hub's web app:
+- **Layers** (a community's home), with workgroups, councils, guilds and votes.
+- **Pads** with kinds `meeting`, `series`, `session`, `proposal`, `custom`, `application`,
+  `practice`; statuses `draft`, `published`, `archived`; visibility `public`, `unlisted`,
+  `private`. Pads have sections, revisions, editors and owners, section chat, ballots,
+  requirements with support and comments, and **guest entries confirmed by an emailed link**.
+  A Gov Hub pad is the natural home for the inquiry pad, and a `practice` pad for a practice
+  inquiry.
+- A knowledge layer with an `inquiry` form (status `open` or `closed`) and `claim` forms.
+- **Bridges** between items with relationship `cites`, `supported_by`, `contradicted_by` or
+  `related_to` (fewer than the playbook's eight; `qualifies`, `depends on`, `illustrates`,
+  `duplicates`, `supersedes` have no native type).
+- An SMS gateway (Twilio inbound, STOP/START/HELP), used by Canopi.
+
+Does not exist: the whole `/v1` inquiry API in `inquiry-schema.md` (communities' inquiries,
+inquiry artifacts, claims, contributions, relationships, sessions, arguments, experiments,
+reviews, export, and argument proposals); an **argument** object; inquiry-level charter,
+lifecycle states or stewards; experiment and
+rights-review objects. Hand these off as documents or pad sections.
+
+### What the connector can do
+
+The Canopi MCP connector (checked 2026-12-01) exposes only Gov Hub
 documents (`govhub_list_documents`, `govhub_read_document`), comments (`govhub_comment`,
 `govhub_list_comments`), proposed passage changes reviewed by a chair (`govhub_propose_change`,
 `govhub_list_proposals`), and workgroup chat (`govhub_post_workgroup_message`), acting as the

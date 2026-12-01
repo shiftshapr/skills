@@ -1,6 +1,6 @@
 # Metaweb Inquiry Playbook
 
-> Source copy of the Metaweb Inquiry Playbook v1.0 (29 November 2026), kept as the skill's reference. Links that pointed into the author's private library (*The Metaweb* book and the Metaweb Writing Style Guide) are marked **[library file, not included]**: see `style-guide-access.md` for how to reach them. Section 13 is implemented by this skill package.
+> Copy of the Metaweb Inquiry Playbook v1.0 (29 November 2026), kept as the skill's reference. Section 13 is implemented by this skill package. Gov Hub objects and APIs in sections 10 and 11 are proposals; see `governance-and-rights.md` for what Gov Hub has today.
 
 **Version 1.0 | Proposed operating methodology | 29 November 2026**
 
@@ -14,7 +14,7 @@ This playbook is for any first-class community, whether it is a research group, 
 
 Consider someone who reads an article about a consequential problem. They find a related paper, watch a video, and discuss the subject with three different groups. One conversation contains a useful objection, another a compelling example, and a third a potential solution. By the time the author writes a follow-up, much of that collective work is scattered among comments, messages, recordings, and private notes. Information was produced, but little of the resulting understanding was assembled in a form that the next person can build upon.
 
-In *The Metaweb*, Chapter 11 describes bridges between specific ideas, not just destinations. The relationships themselves can carry meaning: support, contradiction, citation, or another explicitly described connection. Chapter 14 extends this idea to a lens through which contextual information and interactions become visible around content. Chapter 16 proposes WisdomTech, including tools that preserve provenance, convene evidence-based dialogue, and improve collective choice-making. A Metaweb Inquiry applies those ideas at the scale of a community's investigation. See *The Metaweb, Chapters 11, 14 and 16* **[library file, not included]**, printed pp. 187–189, 237–238, 275–278.
+In *The Metaweb*, Chapter 11 describes bridges between specific ideas, not just destinations. The relationships themselves can carry meaning: support, contradiction, citation, or another explicitly described connection. Chapter 14 extends this idea to a lens through which contextual information and interactions become visible around content. Chapter 16 proposes WisdomTech, including tools that preserve provenance, convene evidence-based dialogue, and improve collective choice-making. A Metaweb Inquiry applies those ideas at the scale of a community's investigation. See *The Metaweb*, Chapters 11, 14 and 16, printed pp. 187–189, 237–238, 275–278.
 
 The inquiry is a home for a question, not a container for a predetermined answer. Two articles may give the inquiry its initial shape, but neither is the final word. Participants may discover that the problem was framed incorrectly, that the proposed solution already exists in another form, or that the right next step is to investigate a different question. The ability to recognize and respond to such discoveries is a feature, not a failure.
 
@@ -57,7 +57,7 @@ A **community** is the enduring collective entity. Its **lens** is a view throug
 | Overweb API | Proposed interface for independent applications to read and contribute within authorized scopes |
 | Canopi or other overlay clients | Optional contextual inquiry lens and participation interface |
 | Media and events | Entry points, demonstrations, and opportunities for sensemaking |
-| Execution tools and partners | Coordinate work, experiments, and commitments; MitoLabs is a candidate, not a required dependency |
+| Execution tools and partners | Coordinate work, experiments, and commitments; no particular tool is required |
 
 No single interface should be the only way into an inquiry. A person might discover an argument in an article, join a Monday session, contribute through a mobile page at a workshop, or see a relevant claim through an overlay. Each route leads to the same inquiry and retains the context of the contribution.
 
@@ -344,7 +344,7 @@ A vote on a finding should be explicitly marked as a sentiment or prioritization
 
 A community may adopt a desirable property, implement a system that is intended to realize it, and then discover a consequence that the original designers did not foresee. For example, an overlay introduced to make evidence more visible might also make a person's community affiliation visible when they intended to keep it private. The resulting observation should lead somewhere: to a report, a review of the implementation, possibly a revision of the relevant DP, and, when necessary, constitutional interpretation or amendment.
 
-Reflexive governance describes this capacity to learn from the effects of our own governance. Desirable Properties express qualities we seek; Gov Hub provides the proposed deliberation and decision infrastructure; the Overweb and applications operationalize authorized decisions; evaluation and continuing inquiries feed knowledge back into revision. The reflexive governance conversation proposed treating this as a cross-DP operating model, with DP3 as a candidate anchor rather than placing every aspect of governance inside one DP.
+Reflexive governance describes this capacity to learn from the effects of our own governance. Desirable Properties express qualities we seek; Gov Hub provides the proposed deliberation and decision infrastructure; the Overweb and applications operationalize authorized decisions; evaluation and continuing inquiries feed knowledge back into revision. One proposal is to treat this as a cross-DP operating model, with DP3 as a candidate anchor rather than placing every aspect of governance inside one DP.
 
 ```mermaid
 flowchart TD
@@ -572,7 +572,7 @@ Develop the problem article around static governance and unanticipated effects; 
 
 An illustrative experiment: adopt a reversible lens-disclosure rule, test whether participants can understand and deactivate the lens, gather accessibility and privacy observations, and return the results to the argument. If the rule implicates a fundamental right, refer interpretation or amendment to the constitutional process rather than deciding it through a routine poll.
 
-See [Gael's article, Governing AGI: The Next Institutional Handshake](https://medium.com/@stroombank/governing-agi-the-next-institutional-handshake-7475d39fd7da) and [The Teilhard Test](https://teilhardtest.com/) as related research leads. The conversation's proposed governance loop is a synthesis, not a quotation or claim of endorsement by either author.
+See [Gael's article, Governing AGI: The Next Institutional Handshake](https://medium.com/@stroombank/governing-agi-the-next-institutional-handshake-7475d39fd7da) and [The Teilhard Test](https://teilhardtest.com/) as related research leads. The proposed governance loop here is a synthesis, not a quotation or claim of endorsement by either author.
 
 ## 12.3 Living the Story practice inquiry
 
@@ -715,9 +715,9 @@ The skill should pass representative cases before deployment and be revised thro
 
 # 15. Sources and stewardship
 
-The intellectual foundation is *The Metaweb: The Next Level of the Internet* **[library file, not included]**, particularly Chapter 5 on cognitive freedom, Chapter 11 on the link and bridge (pp. 185–189), Chapter 14 on the lens and context (pp. 237–238), and Chapter 16 on WisdomTech and collective intelligence (pp. 275–278). The book's closing call to live the story we want to tell connects collective cognitive capabilities to our responsibility for the future. The book establishes the conceptual direction; the inquiry lifecycle, Gov Hub data model, guest gateway and API contracts are contemporary proposals.
+The intellectual foundation is *The Metaweb: The Next Level of the Internet*, particularly Chapter 5 on cognitive freedom, Chapter 11 on the link and bridge (pp. 185–189), Chapter 14 on the lens and context (pp. 237–238), and Chapter 16 on WisdomTech and collective intelligence (pp. 275–278). The book's closing call to live the story we want to tell connects collective cognitive capabilities to our responsibility for the future. The book establishes the conceptual direction; the inquiry lifecycle, Gov Hub data model, guest gateway and API contracts are contemporary proposals.
 
-The immediate design inputs are the November 2026 conversations *Top 7 Integrations* (first-class communities, lenses, community-agnostic inquiry, Gov Hub and APIs), *Compare Article And Paper* (reflexive governance, DPs, rights and the Living Constitution), and *Workshop Copy Writing* (Living the Story, triads, practice pads and low-friction event participation). The recent superintelligence inquiry provides an additional worked example. Editorial guidance: *Metaweb Writing Style Guide v1.0* **[library file, not included]**.
+Editorial guidance: the Metaweb Writing Style Guide (see `style-guide-access.md`).
 
 Related public references for further exploration: [Gov Hub](https://govhub.live/), [Desirable Properties](https://book.desirableproperties.org/), [The Teilhard Test](https://teilhardtest.com/), and [Living the Story](https://livethestory.substack.com/). These are destinations and research leads; proposed implementation details require verification against the current systems.
 

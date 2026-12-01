@@ -1,7 +1,7 @@
-# Style guide and library access
+# Style guide and book access
 
-The playbook cites two items from its author's private library that are not part of this
-package and must not be reconstructed from memory:
+Two works shape the skill's writing and concepts. Neither is bundled, and neither may be
+reconstructed from memory:
 
 - **Metaweb Writing Style Guide v1.0** (editorial guidance)
 - **The Metaweb: The Next Level of the Internet** (conceptual foundation; chapters 5, 11, 14, 16)

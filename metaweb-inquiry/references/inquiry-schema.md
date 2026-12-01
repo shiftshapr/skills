@@ -104,7 +104,10 @@ Ledger table to emit:
 
 Visibility must not leak through relationships, search, AI context, exports or media links.
 
-## Proposed API (illustrative, not assumed to exist)
+## Proposed API (does not exist)
+
+None of these endpoints exist in Gov Hub as of 2026-12-01. They are the playbook's
+implementation target. Never call them or describe them as available.
 
 ```text
 POST /v1/communities/{communityId}/inquiries
@@ -115,5 +118,5 @@ POST /v1/arguments/{argumentId}/proposals
 GET  /v1/inquiries/{inquiryId}/export
 ```
 
-Handoffs that target this API state that it is a proposal, include idempotency keys for
+Handoffs that target this API say it is a proposal, include idempotency keys for
 creation, and expect optimistic version checks on writes.
