@@ -8,6 +8,7 @@ scripts or templates it uses.
 | [substack-lens-replies](substack-lens-replies/SKILL.md) | Daily Substack outreach, end to end: finds posts from your inbox and keyword search, comments with one real question through your project's lens, follows up on replies, hearts, drafts proposals, files notifications, keeps a tracker doc and emails a summary. |
 | [metaweb-inquiry](metaweb-inquiry/SKILL.md) | Plans, launches, extends and audits community-owned Metaweb Inquiries: charter and evidence ledger, problem and solution articles, landing page and pad, Gov Hub argument, sessions, media, synthesis and audit. Keeps drafts separate from anything actually published, and works without a Gov Hub connector. |
 | [stash-secret](stash-secret/SKILL.md) | Puts backup codes, recovery keys and wallet seed words into the macOS Passwords app without Claude ever reading them: queues them in an import file you import by hand, then deletes it. |
+| [dp-map](dp-map/SKILL.md) | Maps a text, file, link, transcript or question to a set of Desirable Properties through a DP map service you point it at (`DP_MAP_URL`, `DP_MAP_KEY`): which properties it touches, up to three proposed properties, and an evidence label on each. Never guesses without the service. |
 
 ## Video
 
