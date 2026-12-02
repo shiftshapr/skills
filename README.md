@@ -9,6 +9,7 @@ scripts or templates it uses.
 | [metaweb-inquiry](metaweb-inquiry/SKILL.md) | Plans, launches, extends and audits community-owned Metaweb Inquiries: charter and evidence ledger, problem and solution articles, landing page and pad, Gov Hub argument, sessions, media, synthesis and audit. Keeps drafts separate from anything actually published, and works without a Gov Hub connector. |
 | [stash-secret](stash-secret/SKILL.md) | Puts backup codes, recovery keys and wallet seed words into the macOS Passwords app without Claude ever reading them: queues them in an import file you import by hand, then deletes it. |
 | [dp-map](dp-map/SKILL.md) | Maps a text, file, link, transcript or question to a set of Desirable Properties through a DP map service you point it at (`DP_MAP_URL`, `DP_MAP_KEY`): which properties it touches, up to three proposed properties, and an evidence label on each. Never guesses without the service. |
+| [substack-post-promotion](substack-post-promotion/SKILL.md) | Turns a published Substack post into drafts for Substack Notes, LinkedIn, X, Bluesky, Facebook, Instagram and TikTok, plus a 20 to 30 second vertical Reel/TikTok video with music. Drafts only; posts only what you approve. |
 
 ## Video
 
