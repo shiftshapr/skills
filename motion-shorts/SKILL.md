@@ -46,6 +46,12 @@ Layout rules for vertical shorts:
   Check that no line wraps awkwardly.
 - Leave the visual's busiest part out of the text band (the template keeps the field clear
   between y = 470 and 1060).
+- Readcheck before delivering: render a still every half second and at every block change,
+  and fail the short if any text leaves the safe zone (x 72 to 1008, y 140 to 1700), overlaps
+  other text or is cut off. Fix and re-render until it passes. Three spot frames miss these.
+- One phrase on screen per beat, and a picture that says something with the text hidden:
+  write a one-line visual brief per beat first ("the viewer sees [thing] do [action],
+  revealing [idea]"), as in the `video-story-arc` beat sheet.
 
 ## 3. Other looks
 
@@ -64,6 +70,11 @@ Layout rules for vertical shorts:
   animation from a video or site. Take the timing and easing, never the reference's artwork
   (see the repo README's note on what may be copied).
 - **3D**: Blender through the Blender MCP server, for character and scene work.
+- **Code-drawn explainers, more styles**: kaomei/explainer-video (MIT, Dec 2026) renders
+  Canvas/Three.js scenes frame by frame with headless Chrome and FFmpeg, ships procedural
+  sound effects, loudness mastering and a readcheck QA gate. Borrow its craft, not its stock
+  text-to-speech voice or its imitations of other channels; it is new and large, so read its
+  `core/` before running it.
 - **Landscape, multi-minute explainers** with narration: the open-source
   `anything2explainer` skill (Remotion + Kokoro TTS) makes polished 16:9 explainers but its
   size is hard-coded to 1280x720, it opens with a slow title card, and its licence is
@@ -76,6 +87,11 @@ Layout rules for vertical shorts:
 
 - **Music**: hand the render to the `music-to-picture` skill and name the key frame (for
   example "title at 17.5 s").
+- **Sound**: a short sound effect (stamp, pop or riser) on the turn and on the title, voice
+  ducking about 9 dB under narration, and a final master at -14 LUFS integrated
+  (`ffmpeg -af loudnorm=I=-14:TP=-1.5`).
+- **Timing to a voice memo**: transcribe it with word timestamps (mlx-whisper) and set each
+  block's `from` to its first word instead of timing by ear.
 - **Voiceover**: record it, or use a voice clone built with `voice-clone-dataset`; keep the
   music low under the voice.
 - **Covers**: pick a frame where the on-screen text makes a claim on its own; check it in a
