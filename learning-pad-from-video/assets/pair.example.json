@@ -1,0 +1,76 @@
+{
+  "title": "Example pad",
+  "sections": [
+    {
+      "id": "part1",
+      "type": "lesson",
+      "title": "Part 1: One idea and its commentary",
+      "content": {
+        "frames": [
+          {
+            "id": "signs",
+            "eyebrow": "The video, 5:02",
+            "heading": "The idea in a few words",
+            "body": "Retell the idea in your own words, under 95 words.",
+            "plain": "The idea in one sentence.",
+            "image": {
+              "src": "https://example.org/pictures/01-signs.svg",
+              "alt": "The whole idea, in words.",
+              "credit": "Illustration made for this pad"
+            },
+            "video": {
+              "title": "Hear it in the video.",
+              "url": "https://www.youtube.com/watch?v=VIDEO_ID",
+              "start": "5:02",
+              "end": "5:55"
+            },
+            "sources": [
+              {"label": "The video, 5:02 to 5:55", "href": "https://www.youtube.com/watch?v=VIDEO_ID&t=302s"}
+            ]
+          },
+          {
+            "id": "signs-meta",
+            "eyebrow": "Meta-layer commentary",
+            "heading": "What it means through the lens",
+            "body": "Agree, add or disagree, and say which source this rests on.",
+            "plain": "The commentary in one sentence.",
+            "figure": {
+              "form": "contrast",
+              "alt": "The whole comparison, in words.",
+              "left": {"title": "Today", "items": ["One thing"]},
+              "right": {"title": "With the lens", "items": ["Another thing"]}
+            },
+            "sources": [
+              {"label": "The property and section you read", "href": "https://desirableproperties.org"}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "care",
+      "type": "text",
+      "title": "Claims to take with care",
+      "content": {"markdown": "- **The claim.** Why you could not support it, with a source."}
+    },
+    {
+      "id": "check",
+      "type": "check",
+      "title": "Check your understanding",
+      "content": {
+        "mode": "check",
+        "questions": [
+          {
+            "id": "one-answer",
+            "kind": "choice",
+            "prompt": "A question with one right answer?",
+            "options": ["First", "Second", "Third"],
+            "answer": 1,
+            "explain": "Why the second is right.",
+            "source": {"label": "The video, 5:02", "href": "https://www.youtube.com/watch?v=VIDEO_ID&t=302s"}
+          }
+        ]
+      }
+    }
+  ]
+}
