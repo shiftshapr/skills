@@ -11,6 +11,7 @@ scripts or templates it uses.
 | [stash-secret](stash-secret/SKILL.md) | Puts backup codes, recovery keys and wallet seed words into the macOS Passwords app without Claude ever reading them: queues them in an import file you import by hand, then deletes it. |
 | [dp-map](dp-map/SKILL.md) | Maps a text, file, link, transcript or question to a set of Desirable Properties through a DP map service you point it at (`DP_MAP_URL`, `DP_MAP_KEY`): which properties it touches, up to three proposed properties, and an evidence label on each. Never guesses without the service. |
 | [substack-post-promotion](substack-post-promotion/SKILL.md) | Turns a published Substack post into drafts for Substack Notes, LinkedIn, X, Bluesky, Facebook, Instagram and TikTok, plus a 20 to 30 second vertical Reel/TikTok video with music. Drafts only; posts only what you approve. |
+| [brc222-bridge](brc222-bridge/SKILL.md) | Makes a BRC-222 context bridge between two exact passages: picks and checks the anchors, chooses the strongest of nine relationships the passages justify, fills in a cheap-to-check proof of relationship, and builds the JSON-LD bridge and the Canopi request body. Python standard library only. |
 
 ## Video
 
