@@ -12,6 +12,7 @@ scripts or templates it uses.
 | [dp-map](dp-map/SKILL.md) | Maps a text, file, link, transcript or question to a set of Desirable Properties through a DP map service you point it at (`DP_MAP_URL`, `DP_MAP_KEY`): which properties it touches, up to three proposed properties, and an evidence label on each. Never guesses without the service. |
 | [substack-post-promotion](substack-post-promotion/SKILL.md) | Turns a published Substack post into drafts for Substack Notes, LinkedIn, X, Bluesky, Facebook, Instagram and TikTok, plus a 20 to 30 second vertical Reel/TikTok video with music. Drafts only; posts only what you approve. |
 | [brc222-bridge](brc222-bridge/SKILL.md) | Makes a BRC-222 context bridge between two exact passages: picks and checks the anchors, chooses the strongest of nine relationships the passages justify, fills in a cheap-to-check proof of relationship, and builds the JSON-LD bridge and the Canopi request body. Python standard library only. |
+| [canopi-opportunity](canopi-opportunity/SKILL.md) | Evaluates a link (a company, community, API, MCP server or product) as an opportunity for Canopi: inventories what the partner offers, explores every Canopi surface, maps each integration point to the Desirable Properties, scores it and recommends a package. Stores the whole analysis in a private knowledge graph, never in a git repo; builds in canopi-sdk only after the owner says go. |
 
 ## Video
 
