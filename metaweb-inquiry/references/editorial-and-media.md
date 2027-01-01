@@ -52,9 +52,13 @@ incomplete.
 - **Plan them in the brief.** For each visual list: ID (`V-01`), placement (after which
   paragraph), what it shows, type (diagram, chart, illustration, photo), content and labels,
   source IDs for any data or quoted structure, and alt text.
-- **Make them.** Build diagrams as SVG or Mermaid where the host can render them, otherwise as
-  PNG; use an image tool for illustrations when one is available. When no tool can render
-  images, deliver the full spec plus Mermaid or SVG source and mark the visual `pending`.
+- **Make them.** When the owner has a `meta-layer-visuals` skill, follow its section on article
+  images: ChatGPT makes every article image, diagrams included, and Baton carries the request.
+  When Baton or ChatGPT can't be reached, keep the brief, mark the visual `pending` and say so.
+  Do not switch to another image maker. Without that skill, build diagrams as SVG or Mermaid
+  where the host can render them, otherwise as PNG, and use an image tool for illustrations when
+  one is available. When no tool can render images, deliver the full spec plus Mermaid or SVG
+  source and mark the visual `pending`.
 - **Accuracy.** A diagram is a claim. It must match the text and the evidence ledger, label
   proposals as proposals, and cite the source of any data or borrowed framework. Do not invent
   numbers to fill a chart.
